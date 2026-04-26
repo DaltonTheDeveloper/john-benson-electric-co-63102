@@ -1,0 +1,19 @@
+{
+  "name": "John Benson Electric Co",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to John Benson Electric Co. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13144211200",
+  "address": "1708 North 8th Street, Saint Louis, MO, 63102",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63102",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#634f66",
+    "accent": "#0a7551"
+  },
+  "recommended_domain": "johnbensonelectric.us",
+  "template": "classic"
+}
